@@ -1,3 +1,5 @@
+# Vibe coded, please read before use
+
 # gg-update
 
 An updater for **Muv-Luv Girls Garden X** (EroLabs) that downloads only what changed.
