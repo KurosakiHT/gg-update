@@ -93,6 +93,11 @@ directly, because the `.bat` waits for a key press.
 - **Exit code**: `0` on success, when there is nothing to do and when you cancel; `1` on an
   error.
 
+## Credits
+
+- [MagisterX/GG_Auto-Updater](https://github.com/MagisterX/GG_Auto-Updater) for the idea of
+  getting the download link from the EroLabs API and downloading with plain curl.
+
 ## License
 
 [AGPL-3.0](LICENSE)
