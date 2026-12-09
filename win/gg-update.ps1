@@ -9,21 +9,14 @@ if ($h) {
     Write-Host @"
 gg-update: keep a Muv-Luv Girls Garden X (EroLabs) install up to date.
 
-Put this script in the game folder, next to the muv_luv_girlsgarden(x)_cl_Data folder.
-It gets the current download link from the EroLabs API, compares every file of the game zip
-with the local copy (size and CRC32), and downloads only the files that are missing or
-different. Existing .neko files are never overwritten. Files not in the zip are left alone.
-If there is no _Data folder next to the script, it offers to download the whole game
-(asked separately, default no; -y does not skip that question): into the script's folder
-if that holds nothing but the script, otherwise into a MuvLuvGirlsGardenX subfolder.
-Later runs from the same place find the game in that subfolder and update it.
-
 Usage: gg-update.bat [option]...   (or gg-update.ps1 [option]...)
   (none)  check, list the files to update, ask [Y/n], then download
   -y      download without asking (e.g. for Task Scheduler)
   -n      check only: list the files to update, download nothing
   -l      list the files inside the game zip
   -h      show this help
+
+See README.md for how it works and for the full-game download.
 "@
     exit 0
 }
